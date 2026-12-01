@@ -1,11 +1,55 @@
 .yoga-photo,
-.yoga-photo1 {
+.yoga-photo1,
+.content-photo {
     display: block;
     width: 100%;
     max-width: 640px;
     height: auto;
     margin: 0 auto;
+}
+
+.yoga-photo,
+.yoga-photo1 {
     cursor: pointer;
+}
+
+.site-header {
+    text-align: center;
+}
+
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1rem;
+    padding: 0.75rem;
+    background-color: #eaf1ec;
+    border-radius: 0.5rem;
+}
+
+.site-nav a {
+    padding: 0.25rem;
+    color: #234f3d;
+    font-weight: 600;
+}
+
+.site-nav a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.page-content {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.page-content > h2 {
+    text-align: center;
 }
 
 figcaption {
@@ -18,4 +62,5 @@ p {
 .yoga-text {
     text-align: center;
     font-size: 1.2em;
-    margin: 20px 0;}
+    margin: 20px 0;
+}
