@@ -1,0 +1,21 @@
+.yoga-photo,
+.yoga-photo1 {
+    display: block;
+    width: 100%;
+    max-width: 640px;
+    height: auto;
+    margin: 0 auto;
+    cursor: pointer;
+}
+
+figcaption {
+    text-align: center;
+}
+
+p {
+    text-align: center;
+}
+.yoga-text {
+    text-align: center;
+    font-size: 1.2em;
+    margin: 20px 0;}
