@@ -26,6 +26,18 @@
                 Photo by Vlada Karpovich from Pexels.
             </figcaption>
         </figure>
+        <section class="flow-finder">
+  <h2>Not sure where to start?</h2>
+  <p>Pick what you need most right now:</p>
+  
+  <div class="flow-buttons">
+    <button onclick="recommendFlow('stress')">Relieve Stress</button>
+    <button onclick="recommendFlow('stiff')">Stretch Tight Muscles</button>
+    <button onclick="recommendFlow('energy')">Boost My Energy</button>
+  </div>
+
+  <div id="flow-result" class="flow-result" aria-live="polite"></div>
+</section>
     </main>
     <script src="script.js"></script>
 </body>

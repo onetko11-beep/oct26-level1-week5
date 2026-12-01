@@ -64,3 +64,61 @@ p {
     font-size: 1.2em;
     margin: 20px 0;
 }
+
+.flow-finder {
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background-color: #262626;
+  border: 1px solid #3a3a3a;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.flow-buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 1.5rem 0;
+}
+
+.flow-buttons button {
+  background-color: transparent;
+  color: #f0f0f0;
+  border: 1px solid #8A9A5B;
+  padding: 10px 18px;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.flow-buttons button:hover {
+  background-color: #8A9A5B;
+  color: #181818;
+  transform: translateY(-2px);
+}
+
+.flow-result {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  background-color: #1c1c1c;
+  border-left: 4px solid #8A9A5B;
+  border-radius: 6px;
+  display: none; /* Hidden until a button is clicked */
+  text-align: left;
+  animation: fadeIn 0.4s ease;
+}
+
+.flow-result a {
+  color: #a3b86c;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
